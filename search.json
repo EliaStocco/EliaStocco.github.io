@@ -102,7 +102,7 @@
     "href": "index.html",
     "title": "Elia Stocco",
     "section": "",
-    "text": "Computational materials scientist and scientific software developer based in Hamburg, Germany.\nI am a PhD researcher at the Max Planck Institute for the Structure and Dynamics of Matter. My work sits at the intersection of first-principles simulations, machine learning, and atomistic modelling. I enjoy building research software that makes demanding simulations practical and reproducible.\nCV Publications GitHub"
+    "text": "This website is under construction.\nI am a PhD researcher at the Max Planck Institute for the Structure and Dynamics of Matter. My work sits at the intersection of first-principles simulations, machine learning, and atomistic modelling. I enjoy building research software that makes demanding simulations practical and reproducible."
   },
   {
     "objectID": "index.html#current-interests",
@@ -112,17 +112,10 @@
     "text": "Current interests\n\nMachine-learning interatomic models and material response properties\nElectric-field-driven nuclear dynamics and polarization\nScientific Python, atomistic simulation workflows, and open-source software"
   },
   {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
+    "objectID": "index.html#this-site",
+    "href": "index.html#this-site",
     "title": "Elia Stocco",
-    "section": "Contact",
-    "text": "Contact\neliastocco@gmail.com"
-  },
-  {
-    "objectID": "index.html#elsewhere",
-    "href": "index.html#elsewhere",
-    "title": "Elia Stocco",
-    "section": "Elsewhere",
-    "text": "Elsewhere\nGitHub · LinkedIn · Google Scholar · ResearchGate · ORCID"
+    "section": "This site",
+    "text": "This site\nBuilt with Quarto, source-controlled on GitHub, and published with GitHub Pages."
   }
 ]
