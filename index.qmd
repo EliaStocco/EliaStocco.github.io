@@ -1,12 +1,37 @@
 ---
 title: "Elia Stocco"
+subtitle: |
+  Computational materials scientist and scientific software developer
+  Hamburg, Germany
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 17em
+  image: assets/profile.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:eliastocco@gmail.com
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en
+    - icon: github
+      text: GitHub
+      href: https://github.com/EliaStocco
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/elia-stocco-b6937a1b5/
+    - icon: journal-text
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Elia-Stocco-3
+    - icon: person-vcard-fill
+      text: ORCID
+      href: https://orcid.org/0009-0000-8234-7005
 ---
 
-Computational materials scientist and scientific software developer based in Hamburg, Germany.
+[This website is under construction.]{style="color: #ff6b6b; font-weight: 600;"}
 
 I am a PhD researcher at the [Max Planck Institute for the Structure and Dynamics of Matter](https://www.mpsd.mpg.de/398886/people). My work sits at the intersection of first-principles simulations, machine learning, and atomistic modelling. I enjoy building research software that makes demanding simulations practical and reproducible.
-
-[CV](cv.qmd){.button} [Publications](publications.qmd){.button} [GitHub](https://github.com/EliaStocco){.button}
 
 ## Current interests
 
@@ -14,10 +39,6 @@ I am a PhD researcher at the [Max Planck Institute for the Structure and Dynamic
 - Electric-field-driven nuclear dynamics and polarization
 - Scientific Python, atomistic simulation workflows, and open-source software
 
-## Contact
+## This site
 
-[eliastocco@gmail.com](mailto:eliastocco@gmail.com)
-
-## Elsewhere
-
-[GitHub](https://github.com/EliaStocco) · [LinkedIn](https://www.linkedin.com/in/elia-stocco-b6937a1b5/) · [Google Scholar](https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Elia-Stocco-3) · [ORCID](https://orcid.org/0009-0000-8234-7005)
+Built with [Quarto](https://quarto.org/), source-controlled on [GitHub](https://github.com/EliaStocco/EliaStocco.github.io), and published with [GitHub Pages](https://pages.github.com/).

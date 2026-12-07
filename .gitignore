@@ -2,3 +2,15 @@
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Task workspaces are local by default. Keep the shared guide tracked.
+/tasks/*
+!/tasks/README.md
+
+# # To version a task handoff, explicitly unignore its directory and contents:
+# # !/tasks/YYYY-MM-DD-short-name/
+# # !/tasks/YYYY-MM-DD-short-name/**
+# !/tasks/2026-12-07-task-records/
+# !/tasks/2026-12-07-task-records/**
+# !/tasks/2026-12-07-dark-modern-template/
+# !/tasks/2026-12-07-dark-modern-template/**

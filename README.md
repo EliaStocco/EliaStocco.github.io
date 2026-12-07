@@ -2,7 +2,7 @@
 
 A minimal personal website and notes section built with [Quarto](https://quarto.org/).
 
-The public website is available at <https://eliastocco.github.io/>.
+The public website is available at [Elia Stocco](https://eliastocco.github.io/).
 
 ## Project structure and Git branches
 

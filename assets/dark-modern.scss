@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+$body-bg: #1f1f1f;
+$body-color: #cccccc;
+$primary: #4daafc;
+$link-color: $primary;
+$link-hover-color: #82c5ff;
+$navbar-dark-color: rgba(#ffffff, 0.72);
+$navbar-dark-hover-color: #4daafc;
+$font-family-sans-serif: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+:root {
+  --vscode-panel: #181818;
+  --vscode-border: #3c3c3c;
+  --vscode-text: #cccccc;
+  --vscode-muted: #a6a6a6;
+  --vscode-accent: #4daafc;
+  --vscode-hover: #2a2d2e;
+}
+
+body {
+  background: $body-bg;
+}
