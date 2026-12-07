@@ -1,0 +1,39 @@
+---
+title: "CV"
+---
+
+## Profile
+
+PhD researcher with experience in computational materials science, scientific software development, and machine-learning-assisted atomistic simulation. Interested in roles where rigorous physics, useful software, and collaborative research meet.
+
+## Experience
+
+### PhD researcher<br>
+Max Planck Institute for the Structure and Dynamics of Matter · Hamburg, Germany
+
+Research on first-principles and machine-learning methods for atomistic simulations, with a focus on electric-field-driven dynamics and material response properties.
+
+## Education
+
+### M.Sc., Physics<br>
+Università di Pavia · 2020–2022
+
+### B.Sc., Physics<br>
+2016–2019
+
+## Technical interests
+
+Scientific Python · electronic-structure theory · atomistic simulations · machine learning · high-performance computing · open-source software
+
+## Languages
+
+Italian (native) · English (professional proficiency) · German (working proficiency)
+
+## Links
+
+[GitHub](https://github.com/EliaStocco) · [LinkedIn](https://www.linkedin.com/in/elia-stocco-b6937a1b5/) · [Google Scholar](https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0000-8234-7005)
+
+<!--
+To add a downloadable PDF CV later, put it in assets/ and add:
+[Download a PDF version](assets/elia-stocco-cv.pdf){.button}
+-->

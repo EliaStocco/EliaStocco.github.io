@@ -1,0 +1,12 @@
+---
+title: "Notes"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+---
+
+Occasional notes on research software, physics, and whatever else I find worth writing down.

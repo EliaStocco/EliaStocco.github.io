@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Elia Stocco"
+  description: "Computational materials scientist and scientific software developer."
+  site-url: "https://eliastocco.github.io"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cv.qmd
+        text: CV
+      - href: publications.qmd
+        text: Publications
+      - href: blog/index.qmd
+        text: Notes
+    right:
+      - icon: github
+        href: https://github.com/EliaStocco
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/elia-stocco-b6937a1b5/
+        aria-label: LinkedIn
+      - icon: mortarboard
+        href: https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en
+        aria-label: Google Scholar
+  page-footer:
+    left: "© 2026 Elia Stocco"
+    right:
+      - text: "ResearchGate"
+        href: https://www.researchgate.net/profile/Elia-Stocco-3
+      - text: "ORCID"
+        href: https://orcid.org/0009-0000-8234-7005
+
+format:
+  html:
+    theme: litera
+    css: assets/styles.css
+    toc: false
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

@@ -1,0 +1,37 @@
+---
+title: "Publications"
+---
+
+This is a hand-curated selection. For the most up-to-date list, see my [Google Scholar profile](https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en) or [ResearchGate profile](https://www.researchgate.net/profile/Elia-Stocco-3).
+
+## 2026
+
+**Magnetic interactions and spin orders in Cr<sub>8</sub> and V<sub>8</sub> ring-shaped molecular magnets from non-collinear *ab initio* calculations.**<br>
+Maria Barbara Maccioni, Elia Stocco, Luca Binci, Andrea Floris, and Matteo Cococcioni.<br>
+[Preprint](https://pure.mpg.de/rest/items/item_3708890_1/component/file_3708891/content)
+
+## 2025
+
+**Electric-field driven nuclear dynamics of liquids and solids from a multi-valued machine-learned dipolar model.**<br>
+Elia Stocco, Christian Carbogno, and Mariana Rossi.<br>
+*npj Computational Materials* (2025).<br>
+[DOI](https://doi.org/10.1038/s41524-025-01751-x) · [Code and data](https://github.com/EliaStocco/ML-dipolar)
+
+**Magnetic properties of Cr<sub>8</sub> and V<sub>8</sub> molecular rings from *ab initio* calculations.**<br>
+Elia Stocco, Maria Barbara Maccioni, Andrea Floris, and Matteo Cococcioni.<br>
+*Physical Review B* (2025).<br>
+[Record](https://unipv.unifind.cineca.it/individual?uri=http%3A%2F%2Firises.unipv.it%2Fresource%2Fitem%2F587345)
+
+## 2024
+
+**i-PI 3.0: A flexible and efficient framework for advanced atomistic simulations.**<br>
+Yair Litman *et al.*, including Elia Stocco.<br>
+*The Journal of Chemical Physics* **161**, 062504 (2024).<br>
+[DOI](https://doi.org/10.1063/5.0215869) · [Project](https://github.com/i-pi/i-pi)
+
+## 2020
+
+**Comparison of Surface Solar Irradiance from Ground Observations and Satellite Data (1990–2016) over a Complex Orography Region (Piedmont—Northwest Italy).**<br>
+Veronica Manara, Elia Stocco, Michele Brunetti, Guglielmina Adele Diolaiuti, Davide Fugazza, Uwe Pfeifroth, Antonella Senese, Jörg Trentmann, and Maurizio Maugeri.<br>
+*Remote Sensing* **12**, 3882 (2020).<br>
+[DOI](https://doi.org/10.3390/rs12233882)
