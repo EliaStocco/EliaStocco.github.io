@@ -14,6 +14,10 @@ I am a PhD researcher at the [Max Planck Institute for the Structure and Dynamic
 - Electric-field-driven nuclear dynamics and polarization
 - Scientific Python, atomistic simulation workflows, and open-source software
 
+## Contact
+
+[eliastocco@gmail.com](mailto:eliastocco@gmail.com)
+
 ## Elsewhere
 
 [GitHub](https://github.com/EliaStocco) · [LinkedIn](https://www.linkedin.com/in/elia-stocco-b6937a1b5/) · [Google Scholar](https://scholar.google.com/citations?user=lW4152IAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Elia-Stocco-3) · [ORCID](https://orcid.org/0009-0000-8234-7005)
