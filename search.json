@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "This is a hand-curated selection. For the most up-to-date list, see my Google Scholar profile or ResearchGate profile."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\nMagnetic interactions and spin orders in Cr8 and V8 ring-shaped molecular magnets from non-collinear ab initio calculations. Maria Barbara Maccioni, Elia Stocco, Luca Binci, Andrea Floris, and Matteo Cococcioni. Preprint"
+  },
+  {
+    "objectID": "publications.html#section-1",
+    "href": "publications.html#section-1",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\nElectric-field driven nuclear dynamics of liquids and solids from a multi-valued machine-learned dipolar model. Elia Stocco, Christian Carbogno, and Mariana Rossi. npj Computational Materials (2025). DOI · Code and data\nMagnetic properties of Cr8 and V8 molecular rings from ab initio calculations. Elia Stocco, Maria Barbara Maccioni, Andrea Floris, and Matteo Cococcioni. Physical Review B (2025). Record"
+  },
+  {
+    "objectID": "publications.html#section-2",
+    "href": "publications.html#section-2",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\ni-PI 3.0: A flexible and efficient framework for advanced atomistic simulations. Yair Litman et al., including Elia Stocco. The Journal of Chemical Physics 161, 062504 (2024). DOI · Project"
+  },
+  {
+    "objectID": "publications.html#section-3",
+    "href": "publications.html#section-3",
+    "title": "Publications",
+    "section": "2020",
+    "text": "2020\nComparison of Surface Solar Irradiance from Ground Observations and Satellite Data (1990–2016) over a Complex Orography Region (Piedmont—Northwest Italy). Veronica Manara, Elia Stocco, Michele Brunetti, Guglielmina Adele Diolaiuti, Davide Fugazza, Uwe Pfeifroth, Antonella Senese, Jörg Trentmann, and Maurizio Maugeri. Remote Sensing 12, 3882 (2020). DOI"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "PhD researcher with experience in computational materials science, scientific software development, and machine-learning-assisted atomistic simulation. Interested in roles where rigorous physics, useful software, and collaborative research meet."
+  },
+  {
+    "objectID": "cv.html#profile",
+    "href": "cv.html#profile",
+    "title": "CV",
+    "section": "",
+    "text": "PhD researcher with experience in computational materials science, scientific software development, and machine-learning-assisted atomistic simulation. Interested in roles where rigorous physics, useful software, and collaborative research meet."
+  },
+  {
+    "objectID": "cv.html#experience",
+    "href": "cv.html#experience",
+    "title": "CV",
+    "section": "Experience",
+    "text": "Experience\n\nPhD researcher\nMax Planck Institute for the Structure and Dynamics of Matter · Hamburg, Germany\nResearch on first-principles and machine-learning methods for atomistic simulations, with a focus on electric-field-driven dynamics and material response properties."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\nM.Sc., Physics\nUniversità di Pavia · 2020–2022\n\n\nB.Sc., Physics\n2016–2019"
+  },
+  {
+    "objectID": "cv.html#technical-interests",
+    "href": "cv.html#technical-interests",
+    "title": "CV",
+    "section": "Technical interests",
+    "text": "Technical interests\nScientific Python · electronic-structure theory · atomistic simulations · machine learning · high-performance computing · open-source software"
+  },
+  {
+    "objectID": "cv.html#languages",
+    "href": "cv.html#languages",
+    "title": "CV",
+    "section": "Languages",
+    "text": "Languages\nItalian (native) · English (professional proficiency) · German (working proficiency)"
+  },
+  {
+    "objectID": "cv.html#links",
+    "href": "cv.html#links",
+    "title": "CV",
+    "section": "Links",
+    "text": "Links\nGitHub · LinkedIn · Google Scholar · ORCID"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Occasional notes on research software, physics, and whatever else I find worth writing down.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Elia Stocco",
+    "section": "",
+    "text": "Computational materials scientist and scientific software developer based in Hamburg, Germany.\nI am a PhD researcher at the Max Planck Institute for the Structure and Dynamics of Matter. My work sits at the intersection of first-principles simulations, machine learning, and atomistic modelling. I enjoy building research software that makes demanding simulations practical and reproducible.\nCV Publications GitHub"
+  },
+  {
+    "objectID": "index.html#current-interests",
+    "href": "index.html#current-interests",
+    "title": "Elia Stocco",
+    "section": "Current interests",
+    "text": "Current interests\n\nMachine-learning interatomic models and material response properties\nElectric-field-driven nuclear dynamics and polarization\nScientific Python, atomistic simulation workflows, and open-source software"
+  },
+  {
+    "objectID": "index.html#elsewhere",
+    "href": "index.html#elsewhere",
+    "title": "Elia Stocco",
+    "section": "Elsewhere",
+    "text": "Elsewhere\nGitHub · LinkedIn · Google Scholar · ResearchGate · ORCID"
+  }
+]
