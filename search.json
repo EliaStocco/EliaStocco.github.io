@@ -77,6 +77,13 @@
     "text": "Languages\nItalian (native) · English (professional proficiency) · German (working proficiency)"
   },
   {
+    "objectID": "cv.html#contact",
+    "href": "cv.html#contact",
+    "title": "CV",
+    "section": "Contact",
+    "text": "Contact\neliastocco@gmail.com"
+  },
+  {
     "objectID": "cv.html#links",
     "href": "cv.html#links",
     "title": "CV",
@@ -103,6 +110,13 @@
     "title": "Elia Stocco",
     "section": "Current interests",
     "text": "Current interests\n\nMachine-learning interatomic models and material response properties\nElectric-field-driven nuclear dynamics and polarization\nScientific Python, atomistic simulation workflows, and open-source software"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Elia Stocco",
+    "section": "Contact",
+    "text": "Contact\neliastocco@gmail.com"
   },
   {
     "objectID": "index.html#elsewhere",
